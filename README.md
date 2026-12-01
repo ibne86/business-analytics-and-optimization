@@ -17,20 +17,6 @@ Developed a linear programming model to maximize profit while satisfying product
 - Sensitivity analysis
 - Optimal solution uniqueness analysis
 
-### Network Diagrams
-
-#### Original Transportation Network
-
-![Original Network](diagrams/Network.drawio.png)
-
-#### Optimal Transportation Network
-
-![Optimal Network](diagrams/Optimal%20solution%20network.drawio.png)
-
-#### Modified Network with Transfer Centre
-
-![Modified Network](diagrams/Modified%20Network%20Model.drawio.png)
-
 ### Results
 
 The model achieved a maximum profit of **€73,295.71** while satisfying the specified operational constraints.
@@ -49,6 +35,20 @@ Developed a minimum-cost network flow model for transporting 218,000 tonnes of o
 - Alternative optimal solution analysis
 - Transshipment network modelling
 - Scenario comparison
+
+### Network Diagrams
+
+#### Original Transportation Network
+
+![Original Network](diagrams/Netwok.drawio.png)
+
+#### Optimal Transportation Network
+
+![Optimal Network](diagrams/Optimal%20solution%20network.drawio.png)
+
+#### Modified Network with Transfer Centre
+
+![Modified Network](diagrams/Modified%20Network%20Model.drawio.png)
 
 ### Results
 
